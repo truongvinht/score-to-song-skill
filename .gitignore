@@ -1,0 +1,37 @@
+# Local working notes and agent state
+/docs/
+.claude/
+.worktrees/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Rendered songs and recordings (copyrighted input, reproducible output)
+*.mid
+*.midi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.aif
+*.aiff
+
+# macOS and editors
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets
+.env
+.env.*
